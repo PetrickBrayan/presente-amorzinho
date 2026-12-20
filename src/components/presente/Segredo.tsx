@@ -1,9 +1,10 @@
 import { useEffect, useRef } from "react";
 
 import { Button } from "@/components/ui/button";
-import { SEGREDO } from "@/lib/conteudo";
+import { useConteudo } from "@/lib/conteudoStore";
 
 export function Segredo({ aberto, onFechar }: { aberto: boolean; onFechar: () => void }) {
+  const SEGREDO = useConteudo().c.segredo;
   const botao = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {

@@ -1,11 +1,13 @@
 import { useState } from "react";
 
-import { MARCOS } from "@/lib/conteudo";
+import { useConteudo } from "@/lib/conteudoStore";
 import { cn } from "@/lib/utils";
 
 import { TituloSecao } from "./Secao";
 
 export function LinhaDoTempo() {
+  const { c } = useConteudo();
+  const MARCOS = c.marcos;
   const [aberto, setAberto] = useState<number | null>(0);
 
   return (
@@ -18,7 +20,7 @@ export function LinhaDoTempo() {
         {MARCOS.map((m, i) => {
           const ativo = aberto === i;
           return (
-            <li key={m.data + m.titulo} className="relative pb-10 last:pb-0">
+            <li key={m.id} className="relative pb-10 last:pb-0">
               <span
                 aria-hidden="true"
                 className={cn(

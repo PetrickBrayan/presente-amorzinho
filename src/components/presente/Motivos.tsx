@@ -1,12 +1,14 @@
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { MOTIVOS } from "@/lib/conteudo";
+import { useConteudo } from "@/lib/conteudoStore";
 import { proximoIndice } from "@/lib/jogo";
 
 import { TituloSecao } from "./Secao";
 
 export function Motivos({ onCoracoes }: { onCoracoes?: (n: number) => void }) {
+  const { c } = useConteudo();
+  const MOTIVOS = c.motivos.map((m) => m.texto);
   const [vistos, setVistos] = useState<number[]>([]);
   const [atual, setAtual] = useState<number | null>(null);
 

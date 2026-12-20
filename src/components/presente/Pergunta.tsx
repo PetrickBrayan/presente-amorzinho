@@ -2,10 +2,12 @@ import { useState, type CSSProperties, type PointerEvent } from "react";
 
 import dusk from "@/assets/dusk-palms.jpg";
 import { Button } from "@/components/ui/button";
-import { MENSAGENS_NAO } from "@/lib/presente";
+import { useConteudo } from "@/lib/conteudoStore";
 import { cn } from "@/lib/utils";
 
 export function Pergunta({ respondeu, onSim }: { respondeu: boolean; onSim: () => void }) {
+  const { c, t } = useConteudo();
+  const MENSAGENS_NAO = c.mensagensNao.map((m) => m.texto);
   const [tentativas, setTentativas] = useState(0);
   const [pos, setPos] = useState<CSSProperties | null>(null);
 
@@ -42,10 +44,11 @@ export function Pergunta({ respondeu, onSim }: { respondeu: boolean; onSim: () =
       <div className="absolute inset-0 bg-gradient-to-b from-bosque-deep via-bosque-deep/40 to-bosque-deep" />
 
       <div className="relative mx-auto max-w-3xl text-center">
-        <p className="eyebrow">E agora eu preciso saber uma coisa...</p>
+        <p className="eyebrow">{t("pergunta.eyebrow")}</p>
         <h2 className="mt-8 font-display text-4xl italic leading-tight text-cream sm:text-6xl">
-          Você aceita continuar sendo o meu{" "}
-          <span className="font-script not-italic text-gold">amorzinho</span> para todo o sempre?
+          {t("pergunta.antes")}{" "}
+          <span className="font-script not-italic text-gold">{t("pergunta.destaque")}</span>{" "}
+          {t("pergunta.depois")}
         </h2>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
@@ -56,7 +59,7 @@ export function Pergunta({ respondeu, onSim }: { respondeu: boolean; onSim: () =
             disabled={respondeu}
             onClick={onSim}
           >
-            ♥ Sim, para sempre
+            {t("pergunta.sim")}
           </Button>
           {!respondeu && !escondido && (
             <>

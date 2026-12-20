@@ -1,11 +1,13 @@
 import { useState } from "react";
 
-import { ENVELOPES } from "@/lib/conteudo";
+import { useConteudo } from "@/lib/conteudoStore";
 import { cn } from "@/lib/utils";
 
 import { TituloSecao } from "./Secao";
 
 export function AbraQuando({ onCoracoes }: { onCoracoes?: (n: number) => void }) {
+  const { c } = useConteudo();
+  const ENVELOPES = c.envelopes;
   const [aberto, setAberto] = useState<number | null>(null);
   const [lidas, setLidas] = useState<number[]>([]);
 
@@ -33,7 +35,7 @@ export function AbraQuando({ onCoracoes }: { onCoracoes?: (n: number) => void })
           const lida = lidas.includes(i);
           return (
             <button
-              key={e.quando}
+              key={e.id}
               type="button"
               onClick={() => alternar(i)}
               aria-expanded={ativo}

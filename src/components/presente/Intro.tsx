@@ -2,9 +2,11 @@ import { useState } from "react";
 
 import stillLife from "@/assets/still-life.jpg";
 import { Button } from "@/components/ui/button";
+import { useConteudo } from "@/lib/conteudoStore";
 import { cn } from "@/lib/utils";
 
 export function Intro({ onLigar }: { onLigar: () => void }) {
+  const { t } = useConteudo();
   const [saindo, setSaindo] = useState(false);
 
   return (
@@ -30,13 +32,12 @@ export function Intro({ onLigar }: { onLigar: () => void }) {
             <span className="font-display text-xs text-cream">♡</span>
           </div>
         </div>
-        <p className="eyebrow">Uma pequena lembrança</p>
+        <p className="eyebrow">{t("intro.eyebrow")}</p>
         <h1 className="mt-4 font-display text-5xl italic leading-tight text-cream sm:text-6xl">
-          Antes de começar...
+          {t("intro.titulo")}
         </h1>
         <p className="mx-auto mt-5 max-w-sm text-xl leading-relaxed text-muted-foreground">
-          Tem uma música esperando para tocar, algumas palavras que eu queria te dizer e uma pequena
-          pergunta no final.
+          {t("intro.texto")}
         </p>
         <Button
           variant="gold"
@@ -47,7 +48,7 @@ export function Intro({ onLigar }: { onLigar: () => void }) {
             onLigar();
           }}
         >
-          ♫ Ligar a vitrola
+          {t("intro.botao")}
         </Button>
       </div>
     </div>

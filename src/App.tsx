@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { AdminPanel } from "@/components/admin/AdminPanel";
 import { AbraQuando } from "@/components/presente/AbraQuando";
 import { Abertura } from "@/components/presente/Abertura";
+import { Album } from "@/components/presente/Album";
+import { Capsulas } from "@/components/presente/Capsulas";
 import { Carta } from "@/components/presente/Carta";
 import { CliqueCoracoes } from "@/components/presente/CliqueCoracoes";
 import { Compromisso } from "@/components/presente/Compromisso";
@@ -10,20 +13,30 @@ import { Final } from "@/components/presente/Final";
 import { Intro } from "@/components/presente/Intro";
 import { JogoMemoria } from "@/components/presente/JogoMemoria";
 import { LinhaDoTempo } from "@/components/presente/LinhaDoTempo";
+import { Mapa } from "@/components/presente/Mapa";
 import { Motivos } from "@/components/presente/Motivos";
 import { Particulas } from "@/components/presente/Particulas";
 import { Pergunta } from "@/components/presente/Pergunta";
 import { PinGate } from "@/components/presente/PinGate";
+import { Playlist } from "@/components/presente/Playlist";
+import { Quiz } from "@/components/presente/Quiz";
+import { Regras } from "@/components/presente/Regras";
+import { Reino } from "@/components/presente/Reino";
 import { Resposta } from "@/components/presente/Resposta";
 import { Segredo } from "@/components/presente/Segredo";
-import { Vales } from "@/components/presente/Vales";
+import { Cupons, Vales } from "@/components/presente/Vales";
+import { Vampira } from "@/components/presente/Vampira";
 import { MiniVitrola, Vitrola } from "@/components/presente/Vitrola";
-import { FAIXAS, urlFaixa } from "@/lib/presente";
+import { useConteudo } from "@/lib/conteudoStore";
+import { urlFaixa } from "@/lib/presente";
 
 type Etapa = "pin" | "intro" | "historia";
 type Cena = "pergunta" | "final" | "carta" | "compromisso";
 
 export default function App() {
+  const { c, ativa, pronto } = useConteudo();
+  const FAIXAS = c.faixas;
+  const [admin, setAdmin] = useState(() => window.location.hash === "#admin");
   const [etapa, setEtapa] = useState<Etapa>("pin");
   const [ligando, setLigando] = useState(false);
   const [cena, setCena] = useState<Cena>("pergunta");
@@ -34,7 +47,8 @@ export default function App() {
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const querTocarRef = useRef(false);
-  const [faixa, setFaixa] = useState(0);
+  const [faixaBruta, setFaixa] = useState(0);
+  const faixa = Math.min(faixaBruta, Math.max(0, FAIXAS.length - 1));
   const [tocando, setTocando] = useState(false);
   const [status, setStatus] = useState("Preparando música");
 
@@ -81,6 +95,25 @@ export default function App() {
     if (querTocarRef.current) void tocar();
   }, [faixa, tocar]);
 
+  useEffect(() => {
+    const aoMudar = () => setAdmin(window.location.hash === "#admin");
+    window.addEventListener("hashchange", aoMudar);
+    return () => window.removeEventListener("hashchange", aoMudar);
+  }, []);
+
+  // Com o admin aberto, pula senha e intro para ver o site ao vivo atrás do painel.
+  useEffect(() => {
+    if (admin) {
+      setEtapa("historia");
+      setLigando(true);
+    }
+  }, [admin]);
+
+  const fecharAdmin = useCallback(() => {
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    setAdmin(false);
+  }, []);
+
   const soltarCoracoes = useCallback((n: number) => setBurst((b) => b + n), []);
   const fecharSegredo = useCallback(() => setSegredo(false), []);
 
@@ -107,6 +140,9 @@ export default function App() {
     setTimeout(() => setEtapa("historia"), 1000);
   };
 
+  // Espera o conteudo.json (no máximo 2,5 s) para não piscar com texto antigo.
+  if (!pronto) return <main className="min-h-screen" aria-busy="true" />;
+
   const rever = () => {
     setRespondeu(false);
     setCena("pergunta");
@@ -123,7 +159,7 @@ export default function App() {
       <audio
         ref={audioRef}
         preload="metadata"
-        src={urlFaixa(FAIXAS[faixa] ?? FAIXAS[0]!)}
+        src={FAIXAS[faixa] ? urlFaixa(FAIXAS[faixa]) : undefined}
         onPlay={() => {
           setTocando(true);
           setStatus("Tocando agora");
@@ -138,7 +174,7 @@ export default function App() {
           setTocando(false);
           setStatus("Não consegui carregar essa música");
         }}
-        onEnded={() => escolher((faixa + 1) % FAIXAS.length)}
+        onEnded={() => escolher((faixa + 1) % Math.max(1, FAIXAS.length))}
       />
 
       <div className="film-grain" aria-hidden="true" />
@@ -166,7 +202,7 @@ export default function App() {
             tocando={tocando}
             status={status}
             onAlternar={alternar}
-            onProxima={() => escolher((faixa + 1) % FAIXAS.length)}
+            onProxima={() => escolher((faixa + 1) % Math.max(1, FAIXAS.length))}
             onEscolher={escolher}
             audioRef={audioRef}
             onSegredo={() => {
@@ -174,8 +210,15 @@ export default function App() {
               soltarCoracoes(40);
             }}
           />
-          <LinhaDoTempo />
-          <Motivos onCoracoes={soltarCoracoes} />
+          {ativa("timeline") && <LinhaDoTempo />}
+          {ativa("album") && <Album onCoracoes={soltarCoracoes} />}
+          {ativa("mapa") && <Mapa onCoracoes={soltarCoracoes} />}
+          {ativa("playlist") && (
+            <Playlist faixaAtual={faixa} tocando={tocando} onTocar={escolher} />
+          )}
+          {ativa("motivos") && <Motivos onCoracoes={soltarCoracoes} />}
+          {ativa("reino") && <Reino onCoracoes={soltarCoracoes} />}
+          {ativa("vampira") && <Vampira onCoracoes={soltarCoracoes} />}
 
           {(cena === "pergunta" || cena === "final") && (
             <Pergunta
@@ -225,9 +268,13 @@ export default function App() {
                   Eu deixei mais algumas surpresinhas guardadas aqui dentro...
                 </p>
               </div>
-              <AbraQuando onCoracoes={soltarCoracoes} />
-              <Vales onCoracoes={soltarCoracoes} />
-              <JogoMemoria onVitoria={() => soltarCoracoes(60)} />
+              {ativa("regras") && <Regras onCoracoes={soltarCoracoes} />}
+              {ativa("quiz") && <Quiz onCoracoes={soltarCoracoes} />}
+              {ativa("abraQuando") && <AbraQuando onCoracoes={soltarCoracoes} />}
+              {ativa("capsulas") && <Capsulas onCoracoes={soltarCoracoes} />}
+              {ativa("vales") && <Vales onCoracoes={soltarCoracoes} />}
+              {ativa("cupons") && <Cupons onCoracoes={soltarCoracoes} />}
+              {ativa("memoria") && <JogoMemoria onVitoria={() => soltarCoracoes(60)} />}
               <Resposta />
             </>
           )}
@@ -242,6 +289,7 @@ export default function App() {
       <CliqueCoracoes ativo={visivel} />
       <Segredo aberto={segredo} onFechar={fecharSegredo} />
       {visivel && <MiniVitrola tocando={tocando} onAlternar={alternar} />}
+      {admin && <AdminPanel onFechar={fecharAdmin} />}
     </main>
   );
 }
