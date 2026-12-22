@@ -8,20 +8,10 @@ export function lerJSON<T>(chave: string, padrao: T): T {
   }
 }
 
-/** Retorna false se não coube (ou se o armazenamento está bloqueado). */
-export function salvarJSON(chave: string, valor: unknown): boolean {
+export function salvarJSON(chave: string, valor: unknown): void {
   try {
     window.localStorage.setItem(chave, JSON.stringify(valor));
-    return true;
   } catch {
-    return false;
-  }
-}
-
-export function removerChave(chave: string): void {
-  try {
-    window.localStorage.removeItem(chave);
-  } catch {
-    /* ignora */
+    /* sem armazenamento: ignora */
   }
 }

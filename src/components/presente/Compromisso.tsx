@@ -1,17 +1,60 @@
 import { forwardRef, useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { useConteudo } from "@/lib/conteudoStore";
 import { lerAssinatura, salvarAssinatura } from "@/lib/presente";
 import { cn } from "@/lib/utils";
 
 type Props = { onVoltar: () => void; onAssinar: () => void };
 
+const CLAUSULAS: { titulo: string; textos: string[]; lista?: string[] }[] = [
+  {
+    titulo: "I — Da escolha",
+    textos: [
+      "Eu prometo continuar escolhendo você. Não somente nos dias bonitos, mas também nos dias comuns, nos dias cansativos e naqueles em que a vida parecer um pouco mais difícil.",
+    ],
+    lista: [
+      "Escolher você mesmo quando a rotina tentar transformar tudo em costume.",
+      "Ouvir seus sonhos, respeitar seus medos e comemorar suas conquistas como se fossem minhas também.",
+      "Segurar sua mão nos momentos em que você precisar de força e aceitar a sua mão quando for a minha vez de precisar.",
+      "Fazer da nossa casa um lugar onde exista paz, carinho, risada e espaço para sermos exatamente quem somos.",
+    ],
+  },
+  {
+    titulo: "II — Do nosso dia",
+    textos: [
+      "Prometo que, quando chegar o dia do nosso casamento, eu vou olhar para você e lembrar de todas as versões de nós que precisaram existir para chegarmos até ali. Vou lembrar do começo, das conversas, das brincadeiras, das dificuldades, dos planos e de tudo aquilo que somente nós entendemos.",
+      "E, mesmo que o vestido, a música, o lugar ou a data sejam diferentes daqueles que hoje imaginamos, quero que uma coisa permaneça exatamente igual: a pessoa diante de mim será você.",
+    ],
+  },
+  {
+    titulo: "III — Da vida depois do sim",
+    textos: [
+      "Eu não quero que o casamento seja o fim de uma história bonita. Quero que seja o começo da parte em que a gente descobre como é dividir a vida de verdade.",
+      "Quero chegar em casa e encontrar você. Quero preparar alguma coisa para nós. Quero aparecer com um pequeno presente porque passei por algum lugar e lembrei de você. Quero conhecer nossas manias, nossas rotinas, nossos lugares preferidos e até aquelas pequenas implicâncias que provavelmente vão continuar existindo depois do casamento.",
+      "Eu não quero somente casar com você. Quero continuar construindo a nossa vida depois que a festa acabar.",
+    ],
+  },
+  {
+    titulo: "IV — Dos dias difíceis",
+    textos: [
+      "Prometo não achar que amar é viver somente de dias perfeitos. Quando houver contas, trabalho, preocupação, cansaço, silêncio ou qualquer outro peso, quero me lembrar de que o problema está de um lado e nós dois estamos do outro.",
+      "Não prometo nunca errar. Prometo tentar reconhecer quando eu errar. Não prometo saber sempre o que dizer. Prometo não deixar de tentar conversar. E não prometo que todos os dias serão fáceis; prometo que, enquanto pudermos, não deixarei de escolher caminhar ao seu lado.",
+    ],
+  },
+  {
+    titulo: "V — Do futuro",
+    textos: [
+      "Não sei exatamente onde estaremos daqui a cinco, dez ou vinte anos. Não sei quantas mudanças a vida vai colocar no nosso caminho. Mas existe uma parte desse futuro que eu consigo imaginar com uma clareza bonita: eu quero descobrir tudo isso com você.",
+      "Se for 2027, eu vou agradecer por termos chegado até lá. Se for depois, eu vou agradecer do mesmo jeito, porque a espera nunca será maior do que a vontade de viver a vida inteira ao seu lado.",
+      "A data pode mudar. O sonho pode precisar esperar. O nosso desejo, porém, continua sendo o mesmo: nós dois.",
+    ],
+  },
+];
+
 export const Compromisso = forwardRef<HTMLElement, Props>(function Compromisso(
   { onVoltar, onAssinar },
   ref,
 ) {
-  const { c, t } = useConteudo();
   const [nome, setNome] = useState("");
   const [assinado, setAssinado] = useState<string | null>(null);
   const [recemAssinado, setRecemAssinado] = useState(false);
@@ -42,21 +85,21 @@ export const Compromisso = forwardRef<HTMLElement, Props>(function Compromisso(
   return (
     <section ref={ref} className="reveal relative px-4 py-24 sm:px-6">
       <div className="mx-auto max-w-2xl text-center">
-        <p className="eyebrow">{t("compromisso.eyebrow")}</p>
+        <p className="eyebrow">Um documento para guardar entre nós</p>
         <h2 className="mt-5 font-display text-4xl italic text-cream sm:text-5xl">
-          {t("compromisso.titulo")}
+          Carta de compromisso
         </h2>
         <p className="mt-3 font-type text-xs tracking-widest text-cream/50">
-          {t("compromisso.data")}
+          Escrita em 3 de outubro de 2026
         </p>
       </div>
 
       <article className="paper print-area mx-auto mt-12 max-w-3xl rounded-[2px] p-3 sm:p-5">
         <div className="relative border-[3px] border-double border-bordo/50 px-6 py-12 sm:px-14">
           <header className="text-center">
-            <p className="font-script text-6xl text-bordo">{t("compromisso.cabecalho")}</p>
+            <p className="font-script text-6xl text-bordo">Carta de Compromisso</p>
             <p className="mt-2 font-type text-[0.65rem] uppercase tracking-[0.35em] text-ink-soft">
-              {t("compromisso.subtitulo")}
+              Para dois corações que decidiram caminhar na mesma direção
             </p>
             <div className="mx-auto mt-6 flex items-center justify-center gap-3 text-bordo/60">
               <span className="h-px w-16 bg-current" />♡<span className="h-px w-16 bg-current" />
@@ -64,69 +107,79 @@ export const Compromisso = forwardRef<HTMLElement, Props>(function Compromisso(
           </header>
 
           <div className="mt-10 space-y-5 text-lg leading-relaxed text-ink">
-            {c.compromissoAbertura.map((p, i) =>
-              p.destaque ? (
-                <p
-                  key={p.id}
-                  className="border-y border-bordo/20 py-5 text-center font-display text-2xl italic text-bordo-deep"
-                >
-                  {p.texto}
-                </p>
-              ) : i === 0 ? (
-                <p key={p.id}>
-                  <span className="float-left mr-3 mt-1 font-display text-6xl leading-[0.8] text-bordo">
-                    {p.texto.slice(0, 1)}
-                  </span>
-                  {p.texto.slice(1)}
-                </p>
-              ) : (
-                <p key={p.id}>{p.texto}</p>
-              ),
-            )}
+            <p>
+              <span className="float-left mr-3 mt-1 font-display text-6xl leading-[0.8] text-bordo">
+                M
+              </span>
+              eu amorzinho, existem documentos que servem para registrar negócios, datas e
+              obrigações. Este não. Este existe somente para registrar uma vontade que mora em mim
+              há algum tempo: a vontade de fazer da nossa história uma vida inteira.
+            </p>
+            <p>
+              Eu quero casar com você. Quero viver aquele dia em que, depois de tantos planos,
+              olhares e sonhos, nós finalmente estaremos diante de tudo aquilo que imaginamos
+              juntos.
+            </p>
+            <p className="border-y border-bordo/20 py-5 text-center font-display text-2xl italic text-bordo-deep">
+              Se depender do meu desejo, eu quero que o nosso casamento aconteça em 2027.
+            </p>
+            <p>
+              Mas deixo isto escrito da maneira mais sincera que consigo: 2027 é o ano que eu
+              desejo, não uma cobrança. Não existe neste papel uma data que valha mais do que nós
+              dois.
+            </p>
+            <p>
+              Se a vida trouxer alguma circunstância que nos faça esperar, nós esperaremos. Se
+              precisarmos mudar a data, mudaremos. Se for necessário recomeçar os planos,
+              recomeçaremos. Eu não quero um calendário perfeito; quero que, quando o nosso dia
+              chegar, ele seja verdadeiramente nosso.
+            </p>
 
-            {c.clausulas.map((cl) => {
-              const textos = cl.textos.split(/\n\s*\n/).filter((x) => x.trim());
-              const lista = cl.lista.split("\n").filter((x) => x.trim());
-              return (
-                <div key={cl.id} className="pt-4">
-                  <h3 className="font-display text-xl font-semibold italic text-petroleo">
-                    {cl.titulo}
-                  </h3>
-                  <div className="mt-3 space-y-4">
-                    {textos.map((tx, i) => (
-                      <p key={i}>{tx}</p>
-                    ))}
-                    {lista.length > 0 && (
-                      <ul className="space-y-2 pl-1">
-                        {lista.map((l, i) => (
-                          <li key={i} className="flex gap-3">
-                            <span className="text-bordo">♡</span>
-                            <span>{l}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
+            {CLAUSULAS.map((c) => (
+              <div key={c.titulo} className="pt-4">
+                <h3 className="font-display text-xl font-semibold italic text-petroleo">
+                  {c.titulo}
+                </h3>
+                <div className="mt-3 space-y-4">
+                  {c.textos.map((t) => (
+                    <p key={t}>{t}</p>
+                  ))}
+                  {c.lista && (
+                    <ul className="space-y-2 pl-1">
+                      {c.lista.map((l) => (
+                        <li key={l} className="flex gap-3">
+                          <span className="text-bordo">♡</span>
+                          <span>{l}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
-              );
-            })}
-
-            {c.compromissoFecho.map((p, i) => (
-              <p key={p.id} className={i === 0 ? "pt-4" : undefined}>
-                {p.texto}
-              </p>
+              </div>
             ))}
+
+            <p className="pt-4">
+              Portanto, deixo registrado neste pequeno documento que eu quero casar com você,
+              construir uma casa com você, formar uma família com você e envelhecer descobrindo
+              novas razões para continuar te escolhendo.
+            </p>
+            <p>
+              E se algum dia nós encontrarmos esta carta anos depois, espero que possamos olhar um
+              para o outro e sorrir, sabendo que aquilo que começou como uma promessa escrita em uma
+              folha acabou virando a nossa vida.
+            </p>
             <div className="space-y-1 pt-4 text-center font-script text-4xl text-bordo">
-              {c.juramentos.map((j) => (
-                <p key={j.id}>{j.texto}</p>
-              ))}
+              <p>Eu escolho você.</p>
+              <p>Eu quero me casar com você.</p>
+              <p>Eu quero uma vida nossa.</p>
             </div>
           </div>
 
           {/* Assinatura */}
           <div className="relative mt-14 border-t border-ink/15 pt-10">
             <p className="text-center font-display text-lg italic text-ink-soft">
-              {t("compromisso.convite")}
+              Se você quiser guardar este momento comigo, escreva seu nome abaixo e assine este
+              pequeno compromisso do nosso jeito.
             </p>
             <div className="mx-auto mt-8 max-w-sm">
               <input
@@ -200,7 +253,8 @@ export const Compromisso = forwardRef<HTMLElement, Props>(function Compromisso(
       </article>
 
       <p className="mx-auto mt-14 max-w-xl text-center font-display text-xl italic leading-relaxed text-cream/80">
-        {t("compromisso.frase")}
+        Que 2027 seja o ano que hoje desejamos. E que, se a vida escolher outro momento para nós, a
+        única coisa que nunca mude seja a vontade de continuar escrevendo essa história juntos.
       </p>
     </section>
   );

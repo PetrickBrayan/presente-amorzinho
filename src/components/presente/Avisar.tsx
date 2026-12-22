@@ -1,7 +1,6 @@
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { useConteudo } from "@/lib/conteudoStore";
 import { linkWhatsApp } from "@/lib/presente";
 
 /**
@@ -23,9 +22,8 @@ export function Avisar({
   numero?: string;
   className?: string;
 }) {
-  const { c } = useConteudo();
   const [copiado, setCopiado] = useState(false);
-  const link = linkWhatsApp(texto, numero ?? c.config.whatsapp);
+  const link = numero === undefined ? linkWhatsApp(texto) : linkWhatsApp(texto, numero);
 
   if (link) {
     return (

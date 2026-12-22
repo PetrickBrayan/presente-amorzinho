@@ -1,5 +1,3 @@
-import { MENSAGENS_NAO_PADRAO } from "./conteudo";
-
 // Conteúdo e regras do presente. As músicas e a foto ficam na pasta public/ do próprio
 // projeto (mesmo repositório), então o endereço é relativo ao site.
 export const ASSETS_BASE: string = import.meta.env.BASE_URL;
@@ -7,9 +5,8 @@ export const ASSETS_BASE: string = import.meta.env.BASE_URL;
 export const PIN_CORRETO = "05092025";
 
 /** Aceita a data com ou sem separadores (ex.: 05/09/2025). */
-export function verificarPin(valor: string, pin: string = PIN_CORRETO): boolean {
-  const esperado = pin.replace(/\D/g, "");
-  return esperado !== "" && valor.replace(/\D/g, "") === esperado;
+export function verificarPin(valor: string): boolean {
+  return valor.replace(/\D/g, "") === PIN_CORRETO;
 }
 
 export type Faixa = { nome: string; descricao: string; arquivo: string };
@@ -40,7 +37,14 @@ export const FAIXAS: Faixa[] = [
 export const urlFaixa = (f: Faixa) => ASSETS_BASE + encodeURIComponent(f.arquivo);
 export const FOTO_URL = ASSETS_BASE + "foto.jpg";
 
-export const MENSAGENS_NAO = MENSAGENS_NAO_PADRAO;
+export const MENSAGENS_NAO = [
+  "Tem certeza?",
+  "Esse botão não parece muito convencido...",
+  "Acho que você clicou errado.",
+  "Tenta o outro. Ele parece mais simpático.",
+  "Você realmente achou que eu ia deixar?",
+  "Então vou ter que esconder esse botão.",
+];
 
 export const ASSINATURA_KEY = "compromisso_assinatura";
 
@@ -73,7 +77,7 @@ export const DATA_INICIO = new Date(2025, 8, 5, 0, 0, 0);
  * Preenchendo, os botões "Avisar" abrem uma conversa com você já com a mensagem pronta.
  * Deixando vazio, o botão apenas copia a mensagem para ela colar onde quiser.
  */
-export const WHATSAPP = "5522998338818";
+export const WHATSAPP = "";
 
 export function linkWhatsApp(texto: string, numero: string = WHATSAPP): string | null {
   const n = numero.replace(/\D/g, "");

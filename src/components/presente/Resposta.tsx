@@ -1,9 +1,8 @@
-import { useConteudo } from "@/lib/conteudoStore";
+import { MENSAGEM_RESPOSTA } from "@/lib/conteudo";
 
 import { Avisar } from "./Avisar";
 
 export function Resposta() {
-  const { c } = useConteudo();
   return (
     <section className="relative px-6 py-24 text-center">
       <div className="mx-auto mb-8 h-px w-24 bg-gold/40" />
@@ -15,7 +14,7 @@ export function Resposta() {
       </p>
       <div className="mt-8 flex justify-center">
         <Avisar
-          texto={c.config.mensagemResposta}
+          texto={MENSAGEM_RESPOSTA}
           rotulo="♥ Responder com um ♡"
           rotuloCopiar="♥ Copiar minha resposta"
         />

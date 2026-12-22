@@ -1,15 +1,11 @@
 import { useEffect, useState } from "react";
 
-import { useConteudo } from "@/lib/conteudoStore";
 import { DATA_INICIO } from "@/lib/presente";
-import { lerData } from "@/lib/modelo";
 import { resumoTempo, tempoJuntos } from "@/lib/tempo";
 
 import { TituloSecao } from "./Secao";
 
-export function Contador({ inicio: inicioProp }: { inicio?: Date }) {
-  const { c } = useConteudo();
-  const inicio = inicioProp ?? lerData(c.config.dataInicio) ?? DATA_INICIO;
+export function Contador({ inicio = DATA_INICIO }: { inicio?: Date }) {
   const [agora, setAgora] = useState(() => new Date());
 
   useEffect(() => {
@@ -29,10 +25,7 @@ export function Contador({ inicio: inicioProp }: { inicio?: Date }) {
 
   return (
     <section className="relative px-6 py-24">
-      <TituloSecao
-        eyebrow={`Desde ${inicio.toLocaleDateString("pt-BR")}`}
-        titulo="Nosso tempo, em tempo real"
-      />
+      <TituloSecao eyebrow="Desde 05/09/2025" titulo="Nosso tempo, em tempo real" />
 
       <p className="mx-auto mt-10 max-w-xl text-center font-display text-2xl italic text-cream">
         Já são <span className="font-script text-5xl not-italic text-gold">{t.totalDias}</span> dias

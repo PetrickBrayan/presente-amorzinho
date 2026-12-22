@@ -2,7 +2,7 @@ import { Pause, Play, SkipForward } from "lucide-react";
 import { useEffect, useRef, useState, type RefObject } from "react";
 
 import { Button } from "@/components/ui/button";
-import { useConteudo } from "@/lib/conteudoStore";
+import { FAIXAS } from "@/lib/presente";
 import { formatarTempo } from "@/lib/tempo";
 import { cn } from "@/lib/utils";
 
@@ -72,8 +72,7 @@ export function Vitrola({
   audioRef,
   onSegredo,
 }: Props) {
-  const FAIXAS = useConteudo().c.faixas;
-  const atual = FAIXAS[faixa] ?? FAIXAS[0];
+  const atual = FAIXAS[faixa] ?? FAIXAS[0]!;
   const toques = useRef(0);
   const ultimo = useRef(0);
 
@@ -88,19 +87,13 @@ export function Vitrola({
     }
   };
 
-  if (!atual) return null;
-
   return (
     <section className="relative px-6 py-24">
       <div className="mx-auto grid max-w-5xl items-center gap-14 rounded-sm border border-gold/15 bg-card p-8 backdrop-blur-md sm:p-12 md:grid-cols-[1fr_1.1fr]">
         {/* Toca-discos */}
         <div className="relative mx-auto aspect-square w-full max-w-[340px]">
           <div className="absolute inset-0 rounded-sm bg-gradient-to-br from-petroleo-deep to-bosque-deep shadow-polaroid" />
-          <div
-            className="vinyl vinyl-spin absolute inset-[9%] cursor-pointer"
-            data-playing={tocando}
-            onClick={aoTocarNoDisco}
-          >
+          <div className="vinyl vinyl-spin absolute inset-[9%]" data-playing={tocando}>
             <div className="vinyl-label">
               <div className="text-center leading-none">
                 <p className="font-script text-xl text-cream">Lana</p>

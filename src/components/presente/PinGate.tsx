@@ -2,12 +2,10 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 
 import dusk from "@/assets/dusk-palms.jpg";
 import { Button } from "@/components/ui/button";
-import { useConteudo } from "@/lib/conteudoStore";
 import { verificarPin } from "@/lib/presente";
 import { cn } from "@/lib/utils";
 
 export function PinGate({ onEntrar }: { onEntrar: () => void }) {
-  const { c, t } = useConteudo();
   const [pin, setPin] = useState("");
   const [erro, setErro] = useState(false);
   const [tentativa, setTentativa] = useState(0);
@@ -19,7 +17,7 @@ export function PinGate({ onEntrar }: { onEntrar: () => void }) {
   const enviar = (e: FormEvent) => {
     e.preventDefault();
     if (saindo) return;
-    if (verificarPin(pin, c.config.pin)) {
+    if (verificarPin(pin)) {
       setErro(false);
       setSaindo(true);
       timerRef.current = window.setTimeout(onEntrar, 900);
@@ -27,7 +25,7 @@ export function PinGate({ onEntrar }: { onEntrar: () => void }) {
     }
     setErro(true);
     setPin("");
-    setTentativa((n) => n + 1);
+    setTentativa((t) => t + 1);
   };
 
   return (
@@ -54,10 +52,10 @@ export function PinGate({ onEntrar }: { onEntrar: () => void }) {
         </div>
         <p className="eyebrow">Só para você</p>
         <h1 className="mt-4 font-display text-5xl italic leading-tight text-cream">
-          {t("pin.titulo")}
+          Antes de entrar...
         </h1>
         <p className="mx-auto mt-4 max-w-xs text-lg leading-relaxed text-muted-foreground">
-          {t("pin.texto")}
+          Essa pequena história tem uma chave que só nós dois conhecemos.
         </p>
 
         <input
@@ -84,14 +82,16 @@ export function PinGate({ onEntrar }: { onEntrar: () => void }) {
           )}
           role="alert"
         >
-          {erro && t("pin.erro")}
+          {erro && "Essa não é a nossa data... tenta de novo, amorzinho."}
         </p>
 
         <Button type="submit" variant="gold" size="pill" className="mt-4">
           Entrar
         </Button>
 
-        <p className="mt-6 font-type text-xs tracking-wider text-cream/50">{t("pin.dica")}</p>
+        <p className="mt-6 font-type text-xs tracking-wider text-cream/50">
+          Dica: o dia em que a nossa história começou.
+        </p>
       </form>
     </div>
   );
