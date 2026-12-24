@@ -18,3 +18,11 @@ Object.defineProperty(window, "matchMedia", {
     dispatchEvent: () => {},
   }),
 });
+
+// jsdom não implementa reprodução de áudio/vídeo: silencia os avisos nos testes.
+Object.defineProperty(HTMLMediaElement.prototype, "load", { configurable: true, value: () => {} });
+Object.defineProperty(HTMLMediaElement.prototype, "pause", { configurable: true, value: () => {} });
+Object.defineProperty(HTMLMediaElement.prototype, "play", {
+  configurable: true,
+  value: () => Promise.resolve(),
+});

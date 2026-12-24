@@ -134,3 +134,148 @@ export const MENSAGEM_RESPOSTA =
 
 export const TEXTO_VALE = (titulo: string) =>
   `Resgatei o meu vale: "${titulo}" ♡ Quando você me cumpre?`;
+
+/* ------------------------------------------------------------------ */
+/* 🏰 O REINO ENCANTADO (a "atração")                                  */
+/* Use {nome} onde o nome da princesa deve aparecer.                   */
+/* ------------------------------------------------------------------ */
+
+export const NOME_PADRAO = "Amorzinho";
+
+export type CenaHistoria = { titulo: string; texto: string; extra?: string };
+
+export const HISTORIA: CenaHistoria[] = [
+  {
+    titulo: "O portão",
+    texto:
+      "Era uma vez, num reino feito de luzes e promessas, uma princesa chamada {nome}. Ela ainda não sabia, mas um príncipe a esperava no portão, com o coração mais acelerado do que ele queria admitir.",
+  },
+  {
+    titulo: "A trilha dos vagalumes",
+    texto:
+      "Para chegar ao castelo era preciso atravessar a floresta encantada. O caminho estava escuro, mas os vagalumes conheciam a princesa e queriam ajudar. Toque neles para acender a trilha.",
+    extra:
+      "A trilha acendeu! Foi só confiar: no escuro, quem gosta da gente sempre aparece com uma luz.",
+  },
+  {
+    titulo: "A valsa",
+    texto:
+      "No salão de cristal, a orquestra tocou a música deles. O príncipe estendeu a mão e o mundo inteiro ficou em silêncio para ver {nome} dançar. Toque no casal para girar.",
+    extra: "Ninguém mais lembrava como era dançar sozinho. Nem o príncipe.",
+  },
+  {
+    titulo: "A carruagem dourada",
+    texto:
+      "Depois da valsa, uma carruagem dourada os levou pelo céu. Lá de cima, o príncipe sussurrou: faça um pedido. Toque no céu para lançar estrelas cadentes.",
+    extra:
+      "O pedido da princesa só ela sabe. O do príncipe é fácil de adivinhar: ficar do lado dela.",
+  },
+  {
+    titulo: "O castelo e os fogos",
+    texto:
+      "Quando chegaram ao castelo, o céu inteiro explodiu em luz. Toque na tela e acenda os fogos. Dizem que, para cada fogo, uma saudade vai embora e um motivo para sorrir fica.",
+    extra:
+      "E eles viveram felizes. Não só para sempre: todos os dias, um de cada vez, escolhendo um ao outro. Esta história está só começando. E um dia, quem sabe, ela sai da tela e vira passeio de verdade.",
+  },
+];
+
+/* ------------------------------------------------------------------ */
+/* 📜 REGRAS DO NAMORO                                                 */
+/* ------------------------------------------------------------------ */
+
+export type Para = "dois" | "principe" | "princesa" | "ouro";
+
+export type Regra = { id: string; texto: string; para: Para };
+
+export const PARA_ROTULO: Record<Para, string> = {
+  dois: "Para os dois",
+  principe: "Para o príncipe",
+  princesa: "Para a princesa",
+  ouro: "Regra de ouro",
+};
+
+export const REGRAS: Regra[] = [
+  {
+    id: "ouro",
+    para: "ouro",
+    texto: "Na dúvida, escolha o carinho. Sempre.",
+  },
+  {
+    id: "bom-dia",
+    para: "dois",
+    texto:
+      "Bom dia e boa noite valem mais do que qualquer presente. Nenhum dia termina sem um “boa noite”.",
+  },
+  {
+    id: "sinceridade",
+    para: "dois",
+    texto: "Sinceridade sempre, mesmo quando for difícil de falar ou de ouvir. Mas com carinho.",
+  },
+  {
+    id: "briga",
+    para: "dois",
+    texto:
+      "Briga não dorme com a gente. Se não der para resolver na hora, pelo menos um abraço antes de dormir.",
+  },
+  {
+    id: "desculpa",
+    para: "dois",
+    texto: "Pedir desculpa sem “mas”. Pedido de desculpa com “mas” é só mais uma discussão.",
+  },
+  {
+    id: "saudade",
+    para: "dois",
+    texto: "Saudade é para ser dita, não guardada. Quem sentir primeiro avisa primeiro.",
+  },
+  {
+    id: "confianca",
+    para: "dois",
+    texto:
+      "Dúvida vira conversa, nunca acusação. Confiança é o que sustenta a casa que a gente quer ter.",
+  },
+  {
+    id: "sonhos",
+    para: "dois",
+    texto:
+      "Torcer pelos sonhos um do outro e comemorar as conquistas como se fossem nossas. Porque são.",
+  },
+  {
+    id: "comida",
+    para: "principe",
+    texto:
+      "Quando perguntar “o que você quer comer?” e ouvir “tanto faz”, o príncipe escolhe com bom humor e sem reclamar do resultado.",
+  },
+  {
+    id: "fotos",
+    para: "principe",
+    texto: "O príncipe tira quantas fotos forem necessárias até ela gostar de uma. Sem suspirar.",
+  },
+  {
+    id: "tempo",
+    para: "princesa",
+    texto:
+      "A princesa tem direito de pedir um tempinho quando precisar, desde que avise que volta já. E volta.",
+  },
+  {
+    id: "pequenas",
+    para: "dois",
+    texto:
+      "Comemorar as coisas pequenas: um dia bom, uma meta cumprida, um café que deu certo. A vida é feita delas.",
+  },
+];
+
+export const MENSAGEM_ACORDO =
+  "Li as regras do nosso namoro e concordo com todas ♡ Acordo firmado!";
+
+export const TEXTO_NOVA_REGRA = (regra: string) =>
+  `Proponho uma regra nova para o nosso namoro: “${regra}” ♡`;
+
+/** Mensagens do botão "Não" (valor padrão; o painel admin pode trocar). */
+export const MENSAGENS_NAO_PADRAO = [
+  "Tem certeza?",
+  "Esse botão não parece muito convencido...",
+  "Acho que você clicou errado.",
+  "Tenta o outro. Ele parece mais simpático.",
+  "Você realmente achou que eu ia deixar?",
+  "Então vou ter que esconder esse botão.",
+];
