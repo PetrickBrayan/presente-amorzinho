@@ -1,0 +1,862 @@
+{
+  "versao": 1,
+  "config": {
+    "whatsapp": "5522998338818",
+    "pin": "05092025",
+    "dataInicio": "2025-09-05",
+    "apelido": "Amorzinho",
+    "mensagemResposta": "Eu vi tudo, li tudo e assinei o nosso compromisso. Eu escolho você também ♡",
+    "mensagemAcordo": "Li as regras do nosso namoro e concordo com todas ♡ Acordo firmado!",
+    "fotoPrincipal": "foto.jpg",
+    "tema": "vinho",
+    "botaoAdmin": true,
+    "estiloReino": "foto",
+    "estiloVampira": "foto",
+    "mostrarClipes": true
+  },
+  "textos": {
+    "intro.eyebrow": "Uma pequena lembrança",
+    "intro.titulo": "Antes de começar...",
+    "intro.texto": "Tem uma música esperando para tocar, algumas palavras que eu queria te dizer e uma pequena pergunta no final.",
+    "intro.botao": "♫ Ligar a vitrola",
+    "pin.titulo": "Antes de entrar...",
+    "pin.texto": "Essa pequena história tem uma chave que só nós dois conhecemos.",
+    "pin.erro": "Essa não é a nossa data... tenta de novo, amorzinho.",
+    "pin.dica": "Dica: o dia em que a nossa história começou.",
+    "abertura.eyebrow": "Para você",
+    "abertura.linha1": "Para o meu",
+    "abertura.linha2": "Zé jacaré...",
+    "abertura.frase": "\"...porque algumas histórias a gente não quer que terminem.\"",
+    "abertura.legenda": "nós dois, em algum lugar do mundo",
+    "abertura.assinatura": "Com amor, seu amorzinho ♡",
+    "pergunta.eyebrow": "E agora eu preciso saber uma coisa...",
+    "pergunta.antes": "Você aceita continuar sendo o meu",
+    "pergunta.destaque": "amorzinho",
+    "pergunta.depois": "para todo o sempre?",
+    "pergunta.sim": "♥ Sim, para sempre",
+    "final.titulo": "É para",
+    "final.destaque": "sempre.",
+    "final.decidido": "Então está decidido.",
+    "final.texto": "Eu e você. Hoje, amanhã e em todos aqueles dias que ainda nem chegaram.",
+    "final.obrigado": "Obrigado por ser meu amorzinho.",
+    "final.ultima": "Mas eu ainda guardei uma última coisa para você...",
+    "carta.eyebrow": "Uma coisa que eu ainda sonho em viver",
+    "carta.titulo": "Para minha futura esposa",
+    "carta.pequeno": "Para guardar no coração",
+    "carta.saudacao": "Meu amorzinho,",
+    "carta.despedida": "Com todo o meu amor,",
+    "carta.assinatura": "seu amorzinho ♡",
+    "carta.rodape": "e que esse seja só o começo da nossa história",
+    "carta.maisTitulo": "Tem mais uma coisa...",
+    "carta.mais1": "Se um dia você esquecer o quanto eu te amo, volte aqui.",
+    "carta.mais2": "E se eu pudesse escolher novamente, escolheria você.",
+    "carta.mais3": "Nossa história ainda tem muita coisa para viver.",
+    "compromisso.eyebrow": "Um documento para guardar entre nós",
+    "compromisso.titulo": "Carta de compromisso",
+    "compromisso.data": "Escrita em 3 de outubro de 2026",
+    "compromisso.cabecalho": "Carta de Compromisso",
+    "compromisso.subtitulo": "Para dois corações que decidiram caminhar na mesma direção",
+    "compromisso.convite": "Se você quiser guardar este momento comigo, escreva seu nome abaixo e assine este pequeno compromisso do nosso jeito.",
+    "compromisso.frase": "Que 2027 seja o ano que hoje desejamos. E que, se a vida escolher outro momento para nós, a única coisa que nunca mude seja a vontade de continuar escrevendo essa história juntos.",
+    "album.eyebrow": "Cada foto, uma lembrança",
+    "album.titulo": "Nosso álbum",
+    "album.sub": "Toque numa foto para virar e ler o que escrevi atrás.",
+    "mapa.eyebrow": "Onde a nossa história aconteceu",
+    "mapa.titulo": "Mapa do tesouro",
+    "mapa.sub": "Cada marca é um lugar que virou lembrança. Toque para abrir.",
+    "playlist.eyebrow": "A trilha sonora da gente",
+    "playlist.titulo": "Nossa playlist",
+    "playlist.sub": "Cada música tem um motivo para estar aqui.",
+    "quiz.eyebrow": "Será que você sabe tudo sobre nós?",
+    "quiz.titulo": "Quiz do casal",
+    "quiz.sub": "Responda com o coração (e com um pouquinho de memória).",
+    "capsulas.eyebrow": "Algumas coisas só abrem na hora certa",
+    "capsulas.titulo": "Cápsula do tempo",
+    "capsulas.sub": "Eu deixei cartas trancadas, esperando uma data. Volte aqui quando chegar a hora.",
+    "cupons.eyebrow": "Direitos garantidos por lei (a nossa)",
+    "cupons.titulo": "Cupons de reclamação",
+    "cupons.sub": "Use com sabedoria. Os cupons não são cumulativos... ou são? Quem decide sou eu.",
+    "vampira.eyebrow": "Depois que o sol se põe...",
+    "vampira.titulo": "Minha vampira",
+    "vampira.intro": "Eu sempre soube: você nasceu para as noites longas, para a luz de velas e para os romances de eternidade. Então esta parte é toda sua, do jeito que você gosta.",
+    "vampira.morcegosBotao": "🦇 Transformar-se em morcegos",
+    "vampira.morcegosResposta": "Pode virar morcego, névoa ou sombra. Eu sempre vou saber te encontrar.",
+    "vampira.pactoTitulo": "O pacto de sangue (e de amor)",
+    "vampira.pactoTexto": "Segure o selo até ele se fechar. Dizem que os pactos feitos à luz de velas nunca se quebram.",
+    "vampira.pactoSelado": "Pacto selado. Que a eternidade tenha o nosso nome.",
+    "vampira.diarioTitulo": "Diário de um vampiro apaixonado"
+  },
+  "secoes": {
+    "timeline": true,
+    "album": true,
+    "mapa": true,
+    "playlist": true,
+    "motivos": true,
+    "reino": true,
+    "vampira": true,
+    "regras": true,
+    "quiz": true,
+    "abraQuando": true,
+    "capsulas": true,
+    "vales": true,
+    "cupons": true,
+    "memoria": true
+  },
+  "abertura": [
+    {
+      "id": "ab1",
+      "texto": "Eu poderia tentar escrever um texto enorme explicando tudo o que você significa para mim."
+    },
+    {
+      "id": "ab2",
+      "texto": "Poderia falar sobre cada momento, cada conversa, cada risada, cada detalhe que fez você se tornar uma parte tão importante da minha vida."
+    },
+    {
+      "id": "ab3",
+      "texto": "Mas acho que, no final das contas, algumas coisas simplesmente não cabem direito em palavras."
+    },
+    {
+      "id": "ab4",
+      "texto": "Então eu só quero que você saiba que, entre todas as pessoas, lugares, momentos e caminhos que poderiam ter acontecido, eu sou muito feliz por ter encontrado você."
+    },
+    {
+      "id": "ab5",
+      "texto": "E se eu pudesse escolher novamente, escolheria você.",
+      "destaque": true
+    }
+  ],
+  "carta": [
+    {
+      "id": "ca1",
+      "texto": "Tem uma coisa que talvez eu não fale tantas vezes quanto deveria, mas que passa pela minha cabeça mais do que você imagina: eu não vejo a hora de casar com você."
+    },
+    {
+      "id": "ca2",
+      "texto": "Eu não penso somente naquele dia bonito, com você de branco e eu te olhando, tentando fingir que não estou completamente emocionado. Eu penso principalmente em tudo que vem depois."
+    },
+    {
+      "id": "ca3",
+      "texto": "Eu sonho com a nossa vida juntos.",
+      "destaque": true
+    },
+    {
+      "id": "ca4",
+      "texto": "Penso em ter uma casa que seja nossa. Em chegar em casa depois de um dia cansativo e saber que vou encontrar você. Em poder te chamar de minha esposa e ainda sentir aquela felicidade meio absurda de pensar que a pessoa que está ali comigo é justamente você."
+    },
+    {
+      "id": "ca5",
+      "texto": "Penso nas coisas simples também. Em preparar alguma coisa para você. Em chegar depois de você e aparecer com um presentinho porque lembrei de alguma coisa que você gosta. Em descobrir nossas pequenas rotinas, nossos lugares preferidos e aquelas brincadeiras que provavelmente só nós dois vamos entender."
+    },
+    {
+      "id": "ca6",
+      "texto": "Quero estar presente nos dias incríveis e também nos dias comuns. Nos dias em que a gente estiver comemorando alguma conquista e nos dias em que tudo parecer dar errado."
+    },
+    {
+      "id": "ca7",
+      "texto": "Eu não quero apenas casar com você. Eu quero construir uma vida com você.",
+      "destaque": true
+    },
+    {
+      "id": "ca8",
+      "texto": "Quero que a palavra \"casa\" tenha o seu abraço. Quero que \"família\" tenha nós dois. Quero que \"futuro\" seja uma coisa que a gente imagine juntos."
+    },
+    {
+      "id": "ca9",
+      "texto": "E se um dia a nossa vida estiver cheia de contas, trabalho, responsabilidades, bagunça, cansaço e aqueles dias em que nada dá certo, eu ainda quero poder olhar para você e saber que somos nós contra o mundo."
+    },
+    {
+      "id": "ca10",
+      "texto": "Porque no fim das contas, não é uma vida perfeita que eu imagino. É uma vida nossa."
+    },
+    {
+      "id": "ca11",
+      "texto": "Com nossos momentos bons, nossas implicâncias, nossas risadas, nossos planos, nossos erros, nossas conquistas e um monte de histórias que ainda nem existem."
+    },
+    {
+      "id": "ca12",
+      "texto": "Eu ainda não sei exatamente como será o nosso futuro. Mas tem uma coisa que eu sei: eu quero descobrir tudo isso com você."
+    }
+  ],
+  "compromissoAbertura": [
+    {
+      "id": "co1",
+      "texto": "Meu amorzinho, existem documentos que servem para registrar negócios, datas e obrigações. Este não. Este existe somente para registrar uma vontade que mora em mim há algum tempo: a vontade de fazer da nossa história uma vida inteira."
+    },
+    {
+      "id": "co2",
+      "texto": "Eu quero casar com você. Quero viver aquele dia em que, depois de tantos planos, olhares e sonhos, nós finalmente estaremos diante de tudo aquilo que imaginamos juntos."
+    },
+    {
+      "id": "co3",
+      "texto": "Se depender do meu desejo, eu quero que o nosso casamento aconteça em 2027.",
+      "destaque": true
+    },
+    {
+      "id": "co4",
+      "texto": "Mas deixo isto escrito da maneira mais sincera que consigo: 2027 é o ano que eu desejo, não uma cobrança. Não existe neste papel uma data que valha mais do que nós dois."
+    },
+    {
+      "id": "co5",
+      "texto": "Se a vida trouxer alguma circunstância que nos faça esperar, nós esperaremos. Se precisarmos mudar a data, mudaremos. Se for necessário recomeçar os planos, recomeçaremos. Eu não quero um calendário perfeito; quero que, quando o nosso dia chegar, ele seja verdadeiramente nosso."
+    }
+  ],
+  "clausulas": [
+    {
+      "id": "cl1",
+      "titulo": "I — Da escolha",
+      "textos": "Eu prometo continuar escolhendo você. Não somente nos dias bonitos, mas também nos dias comuns, nos dias cansativos e naqueles em que a vida parecer um pouco mais difícil.",
+      "lista": "Escolher você mesmo quando a rotina tentar transformar tudo em costume.\nOuvir seus sonhos, respeitar seus medos e comemorar suas conquistas como se fossem minhas também.\nSegurar sua mão nos momentos em que você precisar de força e aceitar a sua mão quando for a minha vez de precisar.\nFazer da nossa casa um lugar onde exista paz, carinho, risada e espaço para sermos exatamente quem somos."
+    },
+    {
+      "id": "cl2",
+      "titulo": "II — Do nosso dia",
+      "textos": "Prometo que, quando chegar o dia do nosso casamento, eu vou olhar para você e lembrar de todas as versões de nós que precisaram existir para chegarmos até ali. Vou lembrar do começo, das conversas, das brincadeiras, das dificuldades, dos planos e de tudo aquilo que somente nós entendemos.\n\nE, mesmo que o vestido, a música, o lugar ou a data sejam diferentes daqueles que hoje imaginamos, quero que uma coisa permaneça exatamente igual: a pessoa diante de mim será você.",
+      "lista": ""
+    },
+    {
+      "id": "cl3",
+      "titulo": "III — Da vida depois do sim",
+      "textos": "Eu não quero que o casamento seja o fim de uma história bonita. Quero que seja o começo da parte em que a gente descobre como é dividir a vida de verdade.\n\nQuero chegar em casa e encontrar você. Quero preparar alguma coisa para nós. Quero aparecer com um pequeno presente porque passei por algum lugar e lembrei de você. Quero conhecer nossas manias, nossas rotinas, nossos lugares preferidos e até aquelas pequenas implicâncias que provavelmente vão continuar existindo depois do casamento.\n\nEu não quero somente casar com você. Quero continuar construindo a nossa vida depois que a festa acabar.",
+      "lista": ""
+    },
+    {
+      "id": "cl4",
+      "titulo": "IV — Dos dias difíceis",
+      "textos": "Prometo não achar que amar é viver somente de dias perfeitos. Quando houver contas, trabalho, preocupação, cansaço, silêncio ou qualquer outro peso, quero me lembrar de que o problema está de um lado e nós dois estamos do outro.\n\nNão prometo nunca errar. Prometo tentar reconhecer quando eu errar. Não prometo saber sempre o que dizer. Prometo não deixar de tentar conversar. E não prometo que todos os dias serão fáceis; prometo que, enquanto pudermos, não deixarei de escolher caminhar ao seu lado.",
+      "lista": ""
+    },
+    {
+      "id": "cl5",
+      "titulo": "V — Do futuro",
+      "textos": "Não sei exatamente onde estaremos daqui a cinco, dez ou vinte anos. Não sei quantas mudanças a vida vai colocar no nosso caminho. Mas existe uma parte desse futuro que eu consigo imaginar com uma clareza bonita: eu quero descobrir tudo isso com você.\n\nSe for 2027, eu vou agradecer por termos chegado até lá. Se for depois, eu vou agradecer do mesmo jeito, porque a espera nunca será maior do que a vontade de viver a vida inteira ao seu lado.\n\nA data pode mudar. O sonho pode precisar esperar. O nosso desejo, porém, continua sendo o mesmo: nós dois.",
+      "lista": ""
+    }
+  ],
+  "compromissoFecho": [
+    {
+      "id": "cf1",
+      "texto": "Portanto, deixo registrado neste pequeno documento que eu quero casar com você, construir uma casa com você, formar uma família com você e envelhecer descobrindo novas razões para continuar te escolhendo."
+    },
+    {
+      "id": "cf2",
+      "texto": "E se algum dia nós encontrarmos esta carta anos depois, espero que possamos olhar um para o outro e sorrir, sabendo que aquilo que começou como uma promessa escrita em uma folha acabou virando a nossa vida."
+    }
+  ],
+  "juramentos": [
+    {
+      "id": "ju1",
+      "texto": "Eu escolho você."
+    },
+    {
+      "id": "ju2",
+      "texto": "Eu quero me casar com você."
+    },
+    {
+      "id": "ju3",
+      "texto": "Eu quero uma vida nossa."
+    }
+  ],
+  "mensagensNao": [
+    {
+      "id": "nao1",
+      "texto": "Tem certeza?"
+    },
+    {
+      "id": "nao2",
+      "texto": "Esse botão não parece muito convencido..."
+    },
+    {
+      "id": "nao3",
+      "texto": "Acho que você clicou errado."
+    },
+    {
+      "id": "nao4",
+      "texto": "Tenta o outro. Ele parece mais simpático."
+    },
+    {
+      "id": "nao5",
+      "texto": "Você realmente achou que eu ia deixar?"
+    },
+    {
+      "id": "nao6",
+      "texto": "Então vou ter que esconder esse botão."
+    }
+  ],
+  "marcos": [
+    {
+      "id": "ma1",
+      "data": "05/09/2025",
+      "titulo": "O começo",
+      "texto": "O dia em que a nossa história começou. Eu ainda não sabia, mas a minha vida estava prestes a ficar bem melhor."
+    },
+    {
+      "id": "y1achm26pd",
+      "data": "05/09/2026",
+      "titulo": "1 Ano de Namoro",
+      "texto": "1 ano de um amor puro, genuíno e leve. 365 dias construindo nossa história, dividindo risadas e descobrindo que o meu lugar favorito no mundo é ao seu lado. Que seja apenas o começo da nossa vida juntos!"
+    },
+    {
+      "id": "ma2",
+      "data": "03/10/2026",
+      "titulo": "A carta de compromisso",
+      "texto": "Foi quando eu escrevi, com toda a sinceridade que eu tinha, a vontade de fazer da nossa história uma vida inteira."
+    },
+    {
+      "id": "ma3",
+      "data": "Hoje",
+      "titulo": "Este presente",
+      "texto": "Cada detalhe daqui foi pensado em você. E eu ainda estou só começando."
+    },
+    {
+      "id": "ma4",
+      "data": "2027",
+      "titulo": "O ano que eu desejo",
+      "texto": "Não é uma cobrança, é um sonho. A data pode mudar, a vontade de ter você ao meu lado não."
+    }
+  ],
+  "motivos": [
+    {
+      "id": "mo1",
+      "texto": "Porque com você até um dia comum vira um dia bom."
+    },
+    {
+      "id": "mo2",
+      "texto": "Porque eu fico mais calmo quando sei que você está por perto."
+    },
+    {
+      "id": "mo3",
+      "texto": "Porque você faz eu querer ser uma pessoa melhor, sem nunca me cobrar isso."
+    },
+    {
+      "id": "mo4",
+      "texto": "Porque eu consigo ser exatamente quem eu sou do seu lado."
+    },
+    {
+      "id": "mo5",
+      "texto": "Porque o seu abraço é o meu lugar preferido no mundo."
+    },
+    {
+      "id": "mo6",
+      "texto": "Porque eu já me peguei sorrindo sozinho só de lembrar de você."
+    },
+    {
+      "id": "mo7",
+      "texto": "Porque você transforma coisa simples em lembrança boa."
+    },
+    {
+      "id": "mo8",
+      "texto": "Porque, nos dias difíceis, lembrar de você já ajuda."
+    },
+    {
+      "id": "mo9",
+      "texto": "Porque a gente se entende até quando ninguém mais entende."
+    },
+    {
+      "id": "mo10",
+      "texto": "Porque eu imagino o meu futuro e você está em todas as cenas."
+    },
+    {
+      "id": "mo11",
+      "texto": "Porque você é a primeira pessoa para quem eu quero contar as novidades."
+    },
+    {
+      "id": "mo12",
+      "texto": "Porque, entre todas as escolhas possíveis, escolher você é a mais fácil."
+    }
+  ],
+  "historia": [
+    {
+      "id": "hi1",
+      "titulo": "O portão",
+      "texto": "Era uma vez, num reino feito de luzes e promessas, uma princesa chamada {nome}. Ela ainda não sabia, mas um príncipe a esperava no portão, com o coração mais acelerado do que ele queria admitir.",
+      "extra": ""
+    },
+    {
+      "id": "hi2",
+      "titulo": "A trilha dos vagalumes",
+      "texto": "Para chegar ao castelo era preciso atravessar a floresta encantada. O caminho estava escuro, mas os vagalumes conheciam a princesa e queriam ajudar. Toque neles para acender a trilha.",
+      "extra": "A trilha acendeu! Foi só confiar: no escuro, quem gosta da gente sempre aparece com uma luz."
+    },
+    {
+      "id": "hi3",
+      "titulo": "A valsa",
+      "texto": "No salão de cristal, a orquestra tocou a música deles. O príncipe estendeu a mão e o mundo inteiro ficou em silêncio para ver {nome} dançar. Toque no casal para girar.",
+      "extra": "Ninguém mais lembrava como era dançar sozinho. Nem o príncipe."
+    },
+    {
+      "id": "hi4",
+      "titulo": "A carruagem dourada",
+      "texto": "Depois da valsa, uma carruagem dourada os levou pelo céu. Lá de cima, o príncipe sussurrou: faça um pedido. Toque no céu para lançar estrelas cadentes.",
+      "extra": "O pedido da princesa só ela sabe. O do príncipe é fácil de adivinhar: ficar do lado dela."
+    },
+    {
+      "id": "hi5",
+      "titulo": "O castelo e os fogos",
+      "texto": "Quando chegaram ao castelo, o céu inteiro explodiu em luz. Toque na tela e acenda os fogos. Dizem que, para cada fogo, uma saudade vai embora e um motivo para sorrir fica.",
+      "extra": "E eles viveram felizes. Não só para sempre: todos os dias, um de cada vez, escolhendo um ao outro. Esta história está só começando. E um dia, quem sabe, ela sai da tela e vira passeio de verdade."
+    }
+  ],
+  "regras": [
+    {
+      "id": "ouro",
+      "para": "ouro",
+      "texto": "Na dúvida, escolha o carinho. Sempre."
+    },
+    {
+      "id": "bom-dia",
+      "para": "dois",
+      "texto": "Bom dia e boa noite valem mais do que qualquer presente. Nenhum dia termina sem um “boa noite”."
+    },
+    {
+      "id": "sinceridade",
+      "para": "dois",
+      "texto": "Sinceridade sempre, mesmo quando for difícil de falar ou de ouvir. Mas com carinho."
+    },
+    {
+      "id": "briga",
+      "para": "dois",
+      "texto": "Briga não dorme com a gente. Se não der para resolver na hora, pelo menos um abraço antes de dormir."
+    },
+    {
+      "id": "desculpa",
+      "para": "dois",
+      "texto": "Pedir desculpa sem “mas”. Pedido de desculpa com “mas” é só mais uma discussão."
+    },
+    {
+      "id": "saudade",
+      "para": "dois",
+      "texto": "Saudade é para ser dita, não guardada. Quem sentir primeiro avisa primeiro."
+    },
+    {
+      "id": "confianca",
+      "para": "dois",
+      "texto": "Dúvida vira conversa, nunca acusação. Confiança é o que sustenta a casa que a gente quer ter."
+    },
+    {
+      "id": "sonhos",
+      "para": "dois",
+      "texto": "Torcer pelos sonhos um do outro e comemorar as conquistas como se fossem nossas. Porque são."
+    },
+    {
+      "id": "comida",
+      "para": "principe",
+      "texto": "Quando perguntar “o que você quer comer?” e ouvir “tanto faz”, o príncipe escolhe com bom humor e sem reclamar do resultado."
+    },
+    {
+      "id": "fotos",
+      "para": "principe",
+      "texto": "O príncipe tira quantas fotos forem necessárias até ela gostar de uma. Sem suspirar."
+    },
+    {
+      "id": "tempo",
+      "para": "princesa",
+      "texto": "A princesa tem direito de pedir um tempinho quando precisar, desde que avise que volta já. E volta."
+    },
+    {
+      "id": "pequenas",
+      "para": "dois",
+      "texto": "Comemorar as coisas pequenas: um dia bom, uma meta cumprida, um café que deu certo. A vida é feita delas."
+    }
+  ],
+  "envelopes": [
+    {
+      "id": "en1",
+      "quando": "Abra quando estiver com saudade",
+      "emoji": "💌",
+      "titulo": "Pertinho, mesmo de longe",
+      "carta": "Se a saudade apertou, respira fundo e lembra: eu também estou pensando em você agora. A distância do dia é só uma pausa na nossa história. Daqui a pouco a gente se vê, e eu vou te abraçar bem forte."
+    },
+    {
+      "id": "en2",
+      "quando": "Abra quando o dia estiver difícil",
+      "emoji": "🌧️",
+      "titulo": "Somos nós contra o mundo",
+      "carta": "Eu sei que tem dia que parece pesado demais. Você não precisa dar conta de tudo sozinha. Eu estou do seu lado, para ouvir, para ficar em silêncio junto ou para fazer qualquer coisa que ajude. Isso também vai passar, e eu vou estar aqui quando passar."
+    },
+    {
+      "id": "en3",
+      "quando": "Abra quando duvidar de si mesma",
+      "emoji": "✨",
+      "titulo": "Eu vejo o que você não vê",
+      "carta": "Se um dia você duvidar do quanto é incrível, volta aqui. Eu enxergo a sua força, o seu cuidado e a sua forma de fazer a vida de quem está perto ficar mais leve. Você é mais capaz do que imagina, e eu tenho orgulho de você."
+    },
+    {
+      "id": "en4",
+      "quando": "Abra quando quiser sorrir",
+      "emoji": "🌹",
+      "titulo": "Uma lembrança para hoje",
+      "carta": "Lembra que a gente tem uma história que ainda nem terminou de ser escrita? Pensa em um momento nosso que te faz rir e deixa esse sorriso ficar. Depois me conta qual foi. Eu quero rir junto."
+    }
+  ],
+  "vales": [
+    {
+      "id": "abraco",
+      "emoji": "🤗",
+      "titulo": "Vale um abraço bem demorado",
+      "descricao": "Sem hora para acabar."
+    },
+    {
+      "id": "jantar",
+      "emoji": "🍝",
+      "titulo": "Vale um jantar a dois",
+      "descricao": "Você escolhe o lugar."
+    },
+    {
+      "id": "filme",
+      "emoji": "🎬",
+      "titulo": "Vale uma noite de filme",
+      "descricao": "Você escolhe o filme (sem reclamar)."
+    },
+    {
+      "id": "cafune",
+      "emoji": "💆",
+      "titulo": "Vale um cafuné",
+      "descricao": "O tempo que você quiser."
+    },
+    {
+      "id": "passeio",
+      "emoji": "🌴",
+      "titulo": "Vale um passeio só nosso",
+      "descricao": "Um lugar novo ou o nosso favorito."
+    },
+    {
+      "id": "desejo",
+      "emoji": "🧞",
+      "titulo": "Vale um pedido surpresa",
+      "descricao": "Qualquer coisa razoável. E algumas não tão razoáveis."
+    }
+  ],
+  "cupons": [
+    {
+      "id": "q1",
+      "emoji": "😤",
+      "titulo": "1 reclamação perdoada",
+      "descricao": "Vale uma reclamação sem consequências: eu escuto, concordo e faço carinho."
+    },
+    {
+      "id": "q2",
+      "emoji": "🙊",
+      "titulo": "1 erro sem “eu avisei”",
+      "descricao": "Vale errar uma vez sem ouvir a frase proibida."
+    },
+    {
+      "id": "q3",
+      "emoji": "⏰",
+      "titulo": "1 atraso perdoado",
+      "descricao": "Sem bronca, desde que venha uma mensagem avisando e um sorriso na chegada."
+    },
+    {
+      "id": "q4",
+      "emoji": "🍕",
+      "titulo": "1 escolha de comida sem reclamar",
+      "descricao": "Você escolhe. Eu como feliz. Sem comentários."
+    },
+    {
+      "id": "q5",
+      "emoji": "😴",
+      "titulo": "1 soneca extra",
+      "descricao": "Mais 10 minutinhos de sono. Que vão virar 40, eu sei."
+    }
+  ],
+  "faixas": [
+    {
+      "id": "f1",
+      "nome": "Video Games",
+      "descricao": "porque algumas músicas parecem contar a nossa história.",
+      "arquivo": "Video Games.mp3"
+    },
+    {
+      "id": "f2",
+      "nome": "Young and Beautiful",
+      "descricao": "para lembrar que certas coisas vão muito além do tempo.",
+      "arquivo": "Young and Beautiful.mp3"
+    },
+    {
+      "id": "f3",
+      "nome": "Say Yes To Heaven",
+      "descricao": "porque algumas respostas a gente já sabe de cor.",
+      "arquivo": "Yes To Heaven.mp3"
+    },
+    {
+      "id": "f4",
+      "nome": "Salvatore",
+      "descricao": "para deixar essa pequena história ainda mais especial.",
+      "arquivo": "Salvatore.mp3"
+    }
+  ],
+  "perguntas": [
+    {
+      "id": "pq1",
+      "pergunta": "Em que dia a nossa história começou?",
+      "a": "05/09/2025",
+      "b": "05/10/2025",
+      "c": "09/05/2025",
+      "d": "15/09/2025",
+      "correta": "a",
+      "explicacao": "Desde esse dia, tudo ficou melhor."
+    },
+    {
+      "id": "pq2",
+      "pergunta": "Em que ano eu sonho com o nosso casamento?",
+      "a": "2026",
+      "b": "2027",
+      "c": "2028",
+      "d": "2030",
+      "correta": "b",
+      "explicacao": "Mas lembre: é um sonho, nunca uma cobrança."
+    },
+    {
+      "id": "pq3",
+      "pergunta": "Qual música abre a nossa vitrola?",
+      "a": "Video Games",
+      "b": "Young and Beautiful",
+      "c": "Say Yes To Heaven",
+      "d": "Salvatore",
+      "correta": "a",
+      "explicacao": "A primeira da lista, para começar a noite."
+    },
+    {
+      "id": "pq4",
+      "pergunta": "Qual é a primeira regra do nosso namoro?",
+      "a": "Na dúvida, escolha o carinho.",
+      "b": "Nunca dormir brigados.",
+      "c": "Sempre dividir a sobremesa.",
+      "d": "Mandar “boa noite” todo dia.",
+      "correta": "a",
+      "explicacao": "É a regra de ouro: vale para todas as outras."
+    },
+    {
+      "id": "pq5",
+      "pergunta": "Em que mês de 2026 eu escrevi a nossa carta de compromisso?",
+      "a": "Agosto",
+      "b": "Outubro",
+      "c": "Novembro",
+      "d": "Setembro",
+      "correta": "b",
+      "explicacao": "Foi em 3 de outubro de 2026, para ser exato."
+    }
+  ],
+  "resultados": [
+    {
+      "id": "r1",
+      "minimo": 0,
+      "titulo": "Precisamos passar mais tempo juntos 😅",
+      "texto": "Sem problema: a gente tem a vida inteira para você decorar tudo sobre nós."
+    },
+    {
+      "id": "r2",
+      "minimo": 40,
+      "titulo": "Quase lá!",
+      "texto": "Você sabe bastante, mas ainda dá para eu te surpreender."
+    },
+    {
+      "id": "r3",
+      "minimo": 80,
+      "titulo": "Você me conhece bem demais",
+      "texto": "Quase perfeito. Quase. Eu ainda tenho segredos guardados."
+    },
+    {
+      "id": "r4",
+      "minimo": 100,
+      "titulo": "Nota máxima ♡",
+      "texto": "Parceira oficial de todas as aventuras. Eu sabia que você ia arrasar."
+    }
+  ],
+  "capsulas": [
+    {
+      "id": "cp1",
+      "emoji": "🎄",
+      "titulo": "Feliz Natal, meu amor",
+      "data": "2026-12-25",
+      "carta": "Feliz Natal, meu amor. Este ano o meu maior presente já está comigo: você. Que a gente tenha muitos outros natais juntos, cada um com mais luz, mais risada e mais mesa cheia. Obrigado por ter feito parte deste ano de um jeito tão bonito."
+    },
+    {
+      "id": "cp2",
+      "emoji": "🎆",
+      "titulo": "O primeiro dia de 2027",
+      "data": "2027-01-01",
+      "carta": "Começou 2027, o ano que eu desejo tanto. Seja ele o ano do nosso sim ou apenas mais um ano de nós, eu só peço uma coisa: que a gente continue escolhendo um ao outro todos os dias. Feliz ano novo, meu amor."
+    },
+    {
+      "id": "cp3",
+      "emoji": "💍",
+      "titulo": "Dois anos de nós",
+      "data": "2027-09-05",
+      "carta": "Dois anos! Parece que o tempo passou voando e, ao mesmo tempo, que eu te conheço desde sempre. Obrigado por cada dia. Se você está lendo isto, é porque a nossa história continuou, e esse é o melhor final que eu poderia imaginar, que na verdade é só mais um começo."
+    }
+  ],
+  "lugares": [
+    {
+      "id": "zsl19ogqlj",
+      "emoji": "🍕",
+      "nome": "Terror da Dieta",
+      "data": "",
+      "historia": "Coordenadas marcadas no mapa: aqui jaz o nosso autocontrole. Não direi onde foi, mas houve um rodízio épico e saímos de lá rolando.",
+      "x": 26,
+      "y": 39
+    },
+    {
+      "id": "v2439o82mf",
+      "emoji": "🎬",
+      "nome": "Distrito ?",
+      "data": "",
+      "historia": "Coordenadas marcadas no mapa: aqui jaz a nossa paz emocional. Fomos enviados para uma arena escura, armados apenas com pipoca, para testemunhar o início do Massacre Quaternário. Sobrevivemos, mas não saímos ilesos...",
+      "x": 51,
+      "y": 57
+    },
+    {
+      "id": "bfomsj0j9m",
+      "emoji": "💍",
+      "nome": "Altos da Coragem",
+      "data": "",
+      "historia": "Localização confidencial. Apenas um ponto no mapa onde eu reuni toda a coragem do mundo e recebi o melhor \"sim\" da minha vida. Quem sabe, sabe!",
+      "x": 24,
+      "y": 82
+    },
+    {
+      "id": "udehyq0qge",
+      "emoji": "🎬",
+      "nome": "Morro dos Lobos",
+      "data": "",
+      "historia": "Coordenadas marcadas no mapa: aqui jaz a nossa tranquilidade. Entramos em uma sala escura para sentir o vento uivar e testemunhar uma paixão intensa, proibida e avassaladora. O lugar exato fica em segredo, mas as emoções ainda ecoam.",
+      "x": 68,
+      "y": 45
+    },
+    {
+      "id": "nzoiumxky3",
+      "emoji": "🍝",
+      "nome": "Massas",
+      "data": "",
+      "historia": "Coordenadas marcadas no mapa: aqui jaz a nossa dieta (de novo). Um ponto estratégico onde encontramos o pastel mais crocante e recheado da região. O endereço exato é segredo de Estado para não formar fila!",
+      "x": 81,
+      "y": 34
+    },
+    {
+      "id": "ct5cc9knfp",
+      "emoji": "🏰",
+      "nome": "Aposentos da Realeza",
+      "data": "",
+      "historia": "Localização confidencial no mapa. O castelo oficial da minha princesa, onde moram os melhores sorrisos, os abraços mais demorados e o meu lugar favorito no mundo inteiro.",
+      "x": 81,
+      "y": 21
+    },
+    {
+      "id": "qd0vjfulkg",
+      "emoji": "🏰",
+      "nome": "Pântano",
+      "data": "",
+      "historia": "Coordenadas marcadas no mapa: o QG oficial (ou o Castelo do Príncipe). Uma base secreta de onde saem os melhores planos, os convites de última hora e onde a saudade aperta sempre que você não está por perto. Endereço estritamente confidencial!",
+      "x": 39,
+      "y": 72
+    },
+    {
+      "id": "zsqenxylrv",
+      "emoji": "🌴",
+      "nome": "Terror da Princesa",
+      "data": "",
+      "historia": "Coordenadas marcadas no mapa: um refúgio secreto entre a areia e o mar. Onde o som das ondas abafou o resto do mundo e o tempo pareceu desacelerar só para a gente. A praia exata fica em sigilo!",
+      "x": 52,
+      "y": 86
+    }
+  ],
+  "musicas": [
+    {
+      "id": "mu1",
+      "titulo": "Video Games",
+      "artista": "Lana Del Rey",
+      "faixaId": "f1",
+      "link": "",
+      "historia": "Foi a primeira que eu quis que tocasse quando você abrisse este presente. Tem cara de noite calma, de dois sozinhos no mundo, e é assim que eu me sinto ao seu lado."
+    },
+    {
+      "id": "mu2",
+      "titulo": "Young and Beautiful",
+      "artista": "Lana Del Rey",
+      "faixaId": "f2",
+      "link": "",
+      "historia": "Para te lembrar de que certas coisas vão muito além do tempo. A beleza passa, mas o que eu sinto por você só cresce."
+    },
+    {
+      "id": "mu3",
+      "titulo": "Say Yes To Heaven",
+      "artista": "Lana Del Rey",
+      "faixaId": "f3",
+      "link": "",
+      "historia": "Porque algumas respostas a gente já sabe de cor. A pergunta que eu fiz no final deste presente tem a mesma resposta."
+    },
+    {
+      "id": "mu4",
+      "titulo": "Salvatore",
+      "artista": "Lana Del Rey",
+      "faixaId": "f4",
+      "link": "",
+      "historia": "Para deixar essa pequena história ainda mais especial, com um toque de filme antigo e de verão sem pressa."
+    }
+  ],
+  "fotos": [
+    {
+      "id": "0otbsc2v5a",
+      "src": "fotos/0otbsc2v5a-my1wc9il.jpg",
+      "legenda": "Beijos, Beijos, Beijos...",
+      "data": "2026-04-08",
+      "verso": "Meu Amorzão e Eu"
+    },
+    {
+      "id": "mv3tlqil6s",
+      "src": "fotos/mv3tlqil6s-my1wcbhk.jpg",
+      "legenda": "Minha comilona Favorita ❤️❤️❤️",
+      "data": "2026-04-08",
+      "verso": "É linda Até comendo coxinha 🍗"
+    },
+    {
+      "id": "ry21rfesz1",
+      "src": "fotos/ry21rfesz1-my1wcd6t.jpg",
+      "legenda": "Vampira ",
+      "data": "2026-04-08",
+      "verso": "Brilhando mais que o Edward rsrsrsrsr 🦇🦇🦇"
+    },
+    {
+      "id": "f2agey13v8",
+      "src": "fotos/f2agey13v8-my1wcep0.jpg",
+      "legenda": "Comprinhas",
+      "data": "2026-04-08",
+      "verso": "Fazendo comprinhas com meu amoooorrrr. "
+    },
+    {
+      "id": "21urr7u42w",
+      "src": "fotos/21urr7u42w-my1wcg75.jpg",
+      "legenda": "Comprinhas",
+      "data": "2026-04-08",
+      "verso": "Fazendo mais comprinhas ..."
+    },
+    {
+      "id": "1xlaxuxt8z",
+      "src": "",
+      "legenda": "",
+      "data": "",
+      "verso": ""
+    }
+  ],
+  "paginasDiario": [
+    {
+      "id": "dv1",
+      "data": "Primeira noite",
+      "texto": "Vivi uma eternidade sem saber o que era esperar o amanhecer só para te ver. Agora eu sei."
+    },
+    {
+      "id": "dv2",
+      "data": "Uma noite qualquer",
+      "texto": "Dizem que vampiros não têm reflexo. Mentira: eu me vejo melhor quando estou ao seu lado."
+    },
+    {
+      "id": "dv3",
+      "data": "Noite de lua cheia",
+      "texto": "Se a imortalidade vier, eu quero dividi-la com você. E, se não vier, eu quero cada dia mortal ao seu lado como se fosse eterno."
+    }
+  ],
+  "segredo": {
+    "titulo": "Você achou o segredo ♡",
+    "texto": "Ninguém disse que tinha um segredo escondido no disco, mas você foi atrás mesmo assim. É a sua cara: curiosa e sem deixar nada passar. Se você chegou até aqui, saiba que eu ficaria feliz de ser descoberto por você todos os dias.",
+    "assinatura": "com amor, seu amorzinho"
+  }
+}
